@@ -23,7 +23,7 @@ Contributions aren't limited to just pull requests.  Detailed bug reports are ex
 
 ## Licensing
 
-1. All projects should use either the [Apache 2.0](https://opensource.org/licenses/Apache-2.0) license.
+1. All projects should use the [Apache 2.0](https://opensource.org/licenses/Apache-2.0) license.
 2. Contributions **must** be compatible with the chosen license.
 3. Contributions **must not** contain confidential information.
 
